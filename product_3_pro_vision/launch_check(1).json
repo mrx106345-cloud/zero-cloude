@@ -1,0 +1,26 @@
+{
+  "check": "launch",
+  "ok": false,
+  "app": "Zero-Cloud Pro Vision 1.0.0",
+  "app_class": "app.ZeroCloudLiteApp",
+  "expected_pages": [
+    "history",
+    "home",
+    "preview",
+    "settings",
+    "ghostpage"
+  ],
+  "subclass": true,
+  "title": "Zero-Cloud Pro Vision 1.0.0 - local invoice extraction",
+  "geometry": "1240x780+130+130",
+  "pages": [
+    "history",
+    "home",
+    "preview",
+    "settings"
+  ],
+  "missing_pages": [
+    "ghostpage"
+  ],
+  "dnd": true
+}

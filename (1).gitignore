@@ -1,0 +1,5 @@
+*.exe
+*.gguf
+*.isa
+installer/
+dist/

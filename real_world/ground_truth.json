@@ -1,0 +1,13 @@
+{
+  "complete-energy-audit-report.pdf": {
+    "expect_status": "review",
+    "vendor": null,
+    "invoice_number": null,
+    "invoice_date": null,
+    "subtotal": null,
+    "tax_amount": null,
+    "grand_total": null,
+    "currency": null,
+    "line_items": null
+  }
+}

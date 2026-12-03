@@ -1,0 +1,15 @@
+*.exe
+*.gguf
+*.isa
+installer/
+dist/
+# Python caches and build artifacts
+__pycache__/
+*.pyc
+build/
+_selftest_tmp/
+selftest_output/
+selftest_report*.json
+launch_check.json
+*.log
+*.err

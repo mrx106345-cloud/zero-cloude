@@ -1,0 +1,125 @@
+{
+  "python": "3.14.7",
+  "tk_patchlevel": "9.0.4",
+  "customtkinter": "6.0.0",
+  "frozen": false,
+  "checks": [
+    {
+      "name": "window + responsive grid weights",
+      "severity": "fatal",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "CTkFont + CTkLabel",
+      "severity": "fatal",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "CTkButton.invoke() command path",
+      "severity": "fatal",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "CTkProgressBar determinate set() [Tk9 regression]",
+      "severity": "fatal",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "CTkProgressBar indeterminate start()/stop()",
+      "severity": "fatal",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "CTkTextbox insert/state/scroll",
+      "severity": "fatal",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "CTkEntry textvariable round-trip",
+      "severity": "fatal",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "CTkOptionMenu / CTkComboBox set+cget",
+      "severity": "fatal",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "CTkSegmentedButton set/get",
+      "severity": "advisory",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "CTkTabview add/set",
+      "severity": "fatal",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "CTkSlider set/get",
+      "severity": "advisory",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "CTkScrollableFrame + 25 children + canvas scroll",
+      "severity": "fatal",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "CTkSwitch + appearance mode switch",
+      "severity": "fatal",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "ttk.Treeview dark styling + rows + tags",
+      "severity": "fatal",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "CTkImage from PIL image",
+      "severity": "fatal",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "CTkImage resize-via-configure quirk (advisory)",
+      "severity": "advisory",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "worker thread -> queue -> after() polling",
+      "severity": "fatal",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "virtual event round-trip (Tk9 probe)",
+      "severity": "advisory",
+      "status": "pass",
+      "detail": ""
+    },
+    {
+      "name": "tkinterdnd2 drag&drop import",
+      "severity": "advisory",
+      "status": "pass",
+      "detail": ""
+    }
+  ],
+  "fatal_failures": 0,
+  "advisory_failures": 0,
+  "ok": true
+}

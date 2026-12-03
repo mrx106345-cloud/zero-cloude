@@ -1,0 +1,38 @@
+# Zero-Cloud Standard - pinned dependencies
+# Python 3.14.7 / Windows x64. Regenerate with:
+#   .\.venvs\standard\Scripts\python.exe -m pip freeze
+
+# --- runtime (required to run the app) ---
+annotated-types==0.8.0
+cffi==2.1.1
+charset-normalizer==3.5.1
+cryptography==50.0.1
+customtkinter==6.0.0
+darkdetect==0.8.0
+diskcache==5.6.3
+et_xmlfile==2.0.0
+Jinja2==3.1.6
+llama_cpp_python==0.3.35
+MarkupSafe==3.0.3
+openpyxl==3.1.5
+packaging==26.3
+pdfminer.six==20260107
+pdfplumber==0.11.10
+pefile==2024.8.26
+pillow==12.3.0
+pycparser==3.0
+pydantic==2.13.5
+pydantic_core==2.46.5
+pypdfium2==5.13.0
+pywin32-ctypes==0.2.3
+tkinterdnd2==0.6.3
+typing-inspection==0.4.4
+typing_extensions==4.16.0
+
+# --- build/dev only (not needed to run the app) ---
+altgraph==0.17.5
+numpy==2.5.3
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.7
+setuptools==84.0.0
+

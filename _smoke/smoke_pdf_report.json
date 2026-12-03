@@ -1,0 +1,37 @@
+{
+  "python": "3.14.7",
+  "frozen": false,
+  "checks": [
+    {
+      "name": "fpdf2 generates sample invoice PDF",
+      "status": "pass",
+      "detail": "c:\\Users\\user\\Desktop\\agent\\zero_cloud_suite\\samples\\smoke_invoice.pdf"
+    },
+    {
+      "name": "pdfplumber extracts text from a digital PDF",
+      "status": "pass",
+      "detail": "166 chars, 7 lines"
+    },
+    {
+      "name": "pdfplumber word positions (regex fallback engine)",
+      "status": "pass",
+      "detail": "21 positioned words (right-aligned fallback possible)"
+    },
+    {
+      "name": "pypdfium2 renders a page (ctypes pdfium load path)",
+      "status": "pass",
+      "detail": "rendered (1654, 2339) -> samples\\smoke_page.png"
+    },
+    {
+      "name": "Pillow loads the rendered page",
+      "status": "pass",
+      "detail": "PIL loaded (1654, 2339) mode=RGB"
+    },
+    {
+      "name": "image-only PDF has no text layer (scan routing)",
+      "status": "pass",
+      "detail": "image-only PDF correctly yields no text layer (scan case)"
+    }
+  ],
+  "ok": true
+}
